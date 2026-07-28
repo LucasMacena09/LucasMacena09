@@ -1,9 +1,7 @@
 <h1>Hi, I'm Lucas Macena 👋</h1>
 
-**`Backend Developer`**
-
 <p>
-  I'm a Back-end Developer focused on building scalable, high-performance, and resilient systems. Specializing in Java (Spring Boot) and Go, I combine clean code principles with modern architectural patterns to solve complex problems. Experienced in relational databases like PostgreSQL and MySQL, I’m always driven by technical excellence and collaboration. Let’s connect and build something impactful!
+  I'm a Software Developer focused on building scalable, high-performance, and reliable software. I work with technologies such as Java (Spring Boot), Go, and modern web development tools, combining clean code principles with solid architectural patterns to solve complex problems. Experienced with relational databases like PostgreSQL and MySQL, I’m always driven by technical excellence, continuous learning, and collaboration. Let’s connect and build something impactful!
 </p>
 
 <p>
@@ -32,6 +30,20 @@
   style="padding-right: 10px;"
   src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg"
 />
+<img
+  align="left"
+  alt="Csharp"
+  title="Csharp"
+  width="30px"
+  style="padding-right: 10px;"
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" />
+<img
+  align="left"
+  alt="Netcore"
+  title="Netcore"
+  width="30px"
+  style="padding-right: 10px;"
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dot-net/dot-net-plain.svg" />
 <img 
   align="left"
   alt="Golang"
@@ -39,6 +51,14 @@
   width="30px"
   style="padding-right: 10px;"
   src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original-wordmark.svg"
+/>
+<img
+  align="left"
+  alt="Golang"
+  title="Golang"
+  width="30px"
+  style="padding-right: 10px;"
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" 
 />
 <img 
   align="left"
