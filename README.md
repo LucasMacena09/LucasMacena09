@@ -32,18 +32,11 @@
 />
 <img
   align="left"
-  alt="Csharp"
-  title="Csharp"
+  alt="PHP"
+  title="PHP"
   width="30px"
   style="padding-right: 10px;"
-  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" />
-<img
-  align="left"
-  alt="Netcore"
-  title="Netcore"
-  width="30px"
-  style="padding-right: 10px;"
-  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dot-net/dot-net-plain.svg" />
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" />
 <img 
   align="left"
   alt="Golang"
@@ -51,14 +44,6 @@
   width="30px"
   style="padding-right: 10px;"
   src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original-wordmark.svg"
-/>
-<img
-  align="left"
-  alt="Golang"
-  title="Golang"
-  width="30px"
-  style="padding-right: 10px;"
-  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" 
 />
 <img 
   align="left"
